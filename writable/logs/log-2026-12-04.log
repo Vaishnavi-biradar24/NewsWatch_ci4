@@ -1,0 +1,90 @@
+CRITICAL - 2026-12-04 16:38:34 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pages/news.php"
+[Method: GET, Route: news]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/news.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('pages/news', [], true)
+ 3 APPPATH\Controllers\Pages.php(14): view('pages/news')
+ 4 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Pages->view('news')
+ 5 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\News_Watch\\public\\index.php')
+CRITICAL - 2026-12-04 16:43:25 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pages/news.php"
+[Method: GET, Route: news]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/news.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('pages/news', [], true)
+ 3 APPPATH\Controllers\Pages.php(14): view('pages/news')
+ 4 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Pages->view('news')
+ 5 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\News_Watch\\public\\index.php')
+CRITICAL - 2026-12-04 16:50:34 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pages/news.php"
+[Method: GET, Route: news]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/news.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('pages/news', [], true)
+ 3 APPPATH\Controllers\Pages.php(14): view('pages/news')
+ 4 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Pages->view('news')
+ 5 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\News_Watch\\public\\index.php')
+CRITICAL - 2026-12-04 16:50:44 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pages/news.php"
+[Method: GET, Route: news]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/news.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('pages/news', [], true)
+ 3 APPPATH\Controllers\Pages.php(14): view('pages/news')
+ 4 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Pages->view('news')
+ 5 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\News_Watch\\public\\index.php')
+CRITICAL - 2026-12-04 16:50:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pages/news.php"
+[Method: GET, Route: news]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pages/news.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('pages/news', [], true)
+ 3 APPPATH\Controllers\Pages.php(14): view('pages/news')
+ 4 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Pages->view('news')
+ 5 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 6 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\News_Watch\\public\\index.php')
+CRITICAL - 2026-12-04 17:35:17 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "create**"
+[Method: GET, Route: news/create%2A%2A]
+in SYSTEMPATH\Router\Router.php on line 766.
+ 1 SYSTEMPATH\Router\Router.php(215): CodeIgniter\Router\Router->checkDisallowedChars('news/create**')
+ 2 SYSTEMPATH\CodeIgniter.php(850): CodeIgniter\Router\Router->handle('news/create**')
+ 3 SYSTEMPATH\CodeIgniter.php(462): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\News_Watch\\public\\index.php')
+CRITICAL - 2026-12-04 17:47:34 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "create**"
+[Method: GET, Route: news/create%2A%2A]
+in SYSTEMPATH\Router\Router.php on line 766.
+ 1 SYSTEMPATH\Router\Router.php(215): CodeIgniter\Router\Router->checkDisallowedChars('news/create**')
+ 2 SYSTEMPATH\CodeIgniter.php(850): CodeIgniter\Router\Router->handle('news/create**')
+ 3 SYSTEMPATH\CodeIgniter.php(462): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\News_Watch\\public\\index.php')
+DEBUG - 2026-12-04 18:18:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-04 18:24:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-04 18:24:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
